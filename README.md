@@ -1,17 +1,17 @@
 # SiV19
 
-I work on Python tooling and full-stack web projects. I’m interested in making software behavior easier to test before release.
+I’m learning artificial intelligence and machine learning, and I’m interested in software engineering, especially building APIs and web applications.
 
-## Selected projects
+## What I work with
 
-### [Sensor Rollout Check](https://github.com/Siva19-hub/Hackathon)
+- **Languages:** Python, Java, C++
+- **Web:** HTML, CSS
+- **APIs:** FastAPI
 
-A Toggle Wars hackathon project that checks how overlapping Flagsmith rules affect sensor reporting. A Python demo evaluates two rule orders against six simulated devices and shows how a rule conflict can change the reporting interval from 60 seconds to 5.
+## What I’m learning
 
-[Watch the narrated demo](https://github.com/Siva19-hub/Hackathon/blob/main/demo.mp4) · [Reproduce the Flagsmith checks](https://github.com/Siva19-hub/Hackathon#reproduce-the-recorded-flagsmith-run)
+I’m learning **NumPy** for numerical computing and **pandas** for working with tabular data. My current focus is getting comfortable with arrays, DataFrames, and preparing data for machine learning.
 
-### [RuralConnect](https://github.com/cyber-penguins-cse/Rural_Connect)
+## Selected project
 
-A team project for a marketplace connecting rural producers and local sellers with customers. The stack includes React, TypeScript, Spring Boot, and Supabase.
-
-[Team repository](https://github.com/cyber-penguins-cse/Rural_Connect) · [My fork](https://github.com/Siva19-hub/Rural_Connecttt)
+**[RuralConnect](https://github.com/cyber-penguins-cse/Rural_Connect)** is a team project for a marketplace connecting rural producers and local sellers with customers. [My fork](https://github.com/Siva19-hub/Rural_Connecttt) is also available.
